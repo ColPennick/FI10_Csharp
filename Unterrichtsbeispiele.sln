@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZugriffProjektA", "ZugriffP
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZugriffProjektB", "ZugriffProjektB\ZugriffProjektB.csproj", "{51221561-3A8A-4036-846A-D37881DE1802}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Interfaces", "Interfaces\Interfaces.csproj", "{11C8D897-879B-4DA9-94E0-D2DD2B2B280F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +41,10 @@ Global
 		{51221561-3A8A-4036-846A-D37881DE1802}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{51221561-3A8A-4036-846A-D37881DE1802}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{51221561-3A8A-4036-846A-D37881DE1802}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11C8D897-879B-4DA9-94E0-D2DD2B2B280F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11C8D897-879B-4DA9-94E0-D2DD2B2B280F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11C8D897-879B-4DA9-94E0-D2DD2B2B280F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11C8D897-879B-4DA9-94E0-D2DD2B2B280F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
