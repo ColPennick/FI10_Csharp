@@ -8,5 +8,12 @@ namespace Interfaces
 {
     internal interface ITest
     {
+        public int Prop
+        {
+            get;
+            set;
+        }
+
+        public void Show();
     }
 }
