@@ -9,11 +9,15 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "VererbungMitarbeiter", "Ver
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PolymorphieMitarbeiter", "PolymorphieMitarbeiter\PolymorphieMitarbeiter.csproj", "{1B992FE7-3E76-441A-B96D-AFCD31D99B71}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZugriffProjektA", "ZugriffProjektA\ZugriffProjektA.csproj", "{932E5DC9-2493-42C4-A886-3E44CBEE762F}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ZugriffProjektA", "ZugriffProjektA\ZugriffProjektA.csproj", "{932E5DC9-2493-42C4-A886-3E44CBEE762F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZugriffProjektB", "ZugriffProjektB\ZugriffProjektB.csproj", "{51221561-3A8A-4036-846A-D37881DE1802}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ZugriffProjektB", "ZugriffProjektB\ZugriffProjektB.csproj", "{51221561-3A8A-4036-846A-D37881DE1802}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Interfaces", "Interfaces\Interfaces.csproj", "{11C8D897-879B-4DA9-94E0-D2DD2B2B280F}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Interfaces", "Interfaces\Interfaces.csproj", "{11C8D897-879B-4DA9-94E0-D2DD2B2B280F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bank", "Bank\Bank.csproj", "{3CF583A3-0E03-4F57-9E5E-979306C1ECA8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankTests", "BankTests\BankTests.csproj", "{4599B4DD-0FFD-45ED-95E1-FD28A77C86F9}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -45,6 +49,14 @@ Global
 		{11C8D897-879B-4DA9-94E0-D2DD2B2B280F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{11C8D897-879B-4DA9-94E0-D2DD2B2B280F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{11C8D897-879B-4DA9-94E0-D2DD2B2B280F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3CF583A3-0E03-4F57-9E5E-979306C1ECA8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CF583A3-0E03-4F57-9E5E-979306C1ECA8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3CF583A3-0E03-4F57-9E5E-979306C1ECA8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CF583A3-0E03-4F57-9E5E-979306C1ECA8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4599B4DD-0FFD-45ED-95E1-FD28A77C86F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4599B4DD-0FFD-45ED-95E1-FD28A77C86F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4599B4DD-0FFD-45ED-95E1-FD28A77C86F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4599B4DD-0FFD-45ED-95E1-FD28A77C86F9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
