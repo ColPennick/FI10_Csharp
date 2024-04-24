@@ -23,6 +23,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "JsonDateien", "JsonDateien\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JsonDateien2", "JsonDateien2\JsonDateien2.csproj", "{D7F75D5A-F740-4335-92E3-409520242D2D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiEinbinden", "ApiEinbinden\ApiEinbinden.csproj", "{F55248F6-CEF4-4BB9-982C-F1867DC47365}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -69,6 +71,10 @@ Global
 		{D7F75D5A-F740-4335-92E3-409520242D2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D7F75D5A-F740-4335-92E3-409520242D2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D7F75D5A-F740-4335-92E3-409520242D2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F55248F6-CEF4-4BB9-982C-F1867DC47365}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F55248F6-CEF4-4BB9-982C-F1867DC47365}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F55248F6-CEF4-4BB9-982C-F1867DC47365}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F55248F6-CEF4-4BB9-982C-F1867DC47365}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
