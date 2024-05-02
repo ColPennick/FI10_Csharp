@@ -33,6 +33,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TryCatch", "TryCatch\TryCat
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StringBuilderVsString", "StringBuilderVsString\StringBuilderVsString.csproj", "{B2403184-2193-48AD-B571-1F92DF3BE058}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Singleton", "Singleton\Singleton.csproj", "{0CEFE25A-E7DA-4445-8EA0-E74C2622FAEB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -99,6 +101,10 @@ Global
 		{B2403184-2193-48AD-B571-1F92DF3BE058}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B2403184-2193-48AD-B571-1F92DF3BE058}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B2403184-2193-48AD-B571-1F92DF3BE058}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0CEFE25A-E7DA-4445-8EA0-E74C2622FAEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CEFE25A-E7DA-4445-8EA0-E74C2622FAEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CEFE25A-E7DA-4445-8EA0-E74C2622FAEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CEFE25A-E7DA-4445-8EA0-E74C2622FAEB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
