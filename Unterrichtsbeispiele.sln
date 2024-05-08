@@ -31,9 +31,11 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Statisch", "Statisch\Statis
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TryCatch", "TryCatch\TryCatch.csproj", "{E9408DF2-6278-4B48-B438-437D4C21A8B5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StringBuilderVsString", "StringBuilderVsString\StringBuilderVsString.csproj", "{B2403184-2193-48AD-B571-1F92DF3BE058}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "StringBuilderVsString", "StringBuilderVsString\StringBuilderVsString.csproj", "{B2403184-2193-48AD-B571-1F92DF3BE058}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Singleton", "Singleton\Singleton.csproj", "{0CEFE25A-E7DA-4445-8EA0-E74C2622FAEB}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Singleton", "Singleton\Singleton.csproj", "{0CEFE25A-E7DA-4445-8EA0-E74C2622FAEB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KomponentenWiederverwenden", "KomponentenWiederverwenden\KomponentenWiederverwenden.csproj", "{DE52163A-F746-4D30-8B6A-0A3B7A8269AA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -105,6 +107,10 @@ Global
 		{0CEFE25A-E7DA-4445-8EA0-E74C2622FAEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0CEFE25A-E7DA-4445-8EA0-E74C2622FAEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0CEFE25A-E7DA-4445-8EA0-E74C2622FAEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE52163A-F746-4D30-8B6A-0A3B7A8269AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE52163A-F746-4D30-8B6A-0A3B7A8269AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE52163A-F746-4D30-8B6A-0A3B7A8269AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE52163A-F746-4D30-8B6A-0A3B7A8269AA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
