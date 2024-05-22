@@ -35,7 +35,9 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "StringBuilderVsString", "St
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Singleton", "Singleton\Singleton.csproj", "{0CEFE25A-E7DA-4445-8EA0-E74C2622FAEB}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KomponentenWiederverwenden", "KomponentenWiederverwenden\KomponentenWiederverwenden.csproj", "{DE52163A-F746-4D30-8B6A-0A3B7A8269AA}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KomponentenWiederverwenden", "KomponentenWiederverwenden\KomponentenWiederverwenden.csproj", "{DE52163A-F746-4D30-8B6A-0A3B7A8269AA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LINQ", "LINQ\LINQ.csproj", "{F65E4F36-9DF9-4E49-A9BA-FF252FF92662}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -111,6 +113,10 @@ Global
 		{DE52163A-F746-4D30-8B6A-0A3B7A8269AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DE52163A-F746-4D30-8B6A-0A3B7A8269AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DE52163A-F746-4D30-8B6A-0A3B7A8269AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F65E4F36-9DF9-4E49-A9BA-FF252FF92662}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F65E4F36-9DF9-4E49-A9BA-FF252FF92662}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F65E4F36-9DF9-4E49-A9BA-FF252FF92662}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F65E4F36-9DF9-4E49-A9BA-FF252FF92662}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
