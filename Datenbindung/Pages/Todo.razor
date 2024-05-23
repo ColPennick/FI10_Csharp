@@ -1,0 +1,38 @@
+﻿@page "/todo"
+@using Datenbindung.Model
+
+<h3>Todo (@todos.Count(x => !x.IsDone))</h3>
+
+<ul>
+    @foreach (TodoItem todo in todos)
+    {
+        <li>
+            <input type="checkbox" @bind="todo.IsDone" />
+            @todo.Title
+        </li>
+    }
+</ul>
+
+<input @bind="newTodo" />
+<button @onclick="OnButtonClick">Aufgabe hinzufügen</button>
+
+
+@code {
+
+
+    private List<TodoItem> todos = new() { 
+        new TodoItem() { Title = "Test ToDo", IsDone = false },
+        new TodoItem() { Title = "2. Test", IsDone = true },
+    };
+
+    private string newTodo = "";
+
+    private void OnButtonClick()
+    {
+        if (!string.IsNullOrWhiteSpace(newTodo))
+        {
+            todos.Add(new TodoItem() { Title = newTodo, IsDone = false });
+            newTodo = "";
+        }
+    }
+}

@@ -1,0 +1,27 @@
+﻿@page "/binding"
+
+<h3>DataBinding</h3>
+
+<h4>DOM-Event</h4>
+<input type="text" placeholder="Schreib etwas..." @onchange="OnInputChange" />
+<h5>Event-Ausgabe</h5>
+<p>@eventOutput</p>
+
+
+<h4>Datenbindung</h4>
+<input type="text" placeholder="Hier auch was schreiben..." @bind="bindingText"/>
+
+<h5>Binding-Ausgabe</h5>
+<p>@bindingText</p>
+
+
+@code {
+    private string eventOutput = "Es wurde bisher keine Event behandelt.";
+
+    private string bindingText = "";
+
+    private void OnInputChange(ChangeEventArgs e)
+    {
+        eventOutput = "Folgender Text wurde eingegeben: " + e.Value;
+    }
+}

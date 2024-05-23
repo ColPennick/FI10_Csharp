@@ -37,7 +37,11 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Singleton", "Singleton\Sing
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KomponentenWiederverwenden", "KomponentenWiederverwenden\KomponentenWiederverwenden.csproj", "{DE52163A-F746-4D30-8B6A-0A3B7A8269AA}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LINQ", "LINQ\LINQ.csproj", "{F65E4F36-9DF9-4E49-A9BA-FF252FF92662}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LINQ", "LINQ\LINQ.csproj", "{F65E4F36-9DF9-4E49-A9BA-FF252FF92662}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DomEvents", "DomEvents\DomEvents.csproj", "{19817DE4-F3A4-4FDC-A48C-9E09BDFBF97C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Datenbindung", "Datenbindung\Datenbindung.csproj", "{5BE5C48B-E85D-4EC0-9BB7-8F50027DFEF7}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -117,6 +121,14 @@ Global
 		{F65E4F36-9DF9-4E49-A9BA-FF252FF92662}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F65E4F36-9DF9-4E49-A9BA-FF252FF92662}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F65E4F36-9DF9-4E49-A9BA-FF252FF92662}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19817DE4-F3A4-4FDC-A48C-9E09BDFBF97C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19817DE4-F3A4-4FDC-A48C-9E09BDFBF97C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19817DE4-F3A4-4FDC-A48C-9E09BDFBF97C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19817DE4-F3A4-4FDC-A48C-9E09BDFBF97C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5BE5C48B-E85D-4EC0-9BB7-8F50027DFEF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BE5C48B-E85D-4EC0-9BB7-8F50027DFEF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BE5C48B-E85D-4EC0-9BB7-8F50027DFEF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5BE5C48B-E85D-4EC0-9BB7-8F50027DFEF7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
