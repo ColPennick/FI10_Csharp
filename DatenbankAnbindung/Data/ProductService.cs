@@ -25,5 +25,13 @@ namespace DatenbankAnbindung.Data
         {
             return await context.Products.ToListAsync();
         }
+
+        public async Task<bool> InsertProduct(Product product)
+        {
+            await context.Products.AddAsync(product);
+            await context.SaveChangesAsync();
+
+            return true;
+        }
     }
 }

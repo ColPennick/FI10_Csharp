@@ -1,0 +1,50 @@
+﻿@page "/neuesProdukt"
+@using DatenbankAnbindung.Data
+@inject ProductService productService
+@inject NavigationManager navigationManager
+
+
+<h3>Neues Produkt</h3>
+<hr />
+
+<form>
+    <div class="row">
+        <div class="col-md-4">
+            <label class="form-label" require>Beschreibung</label>
+            <input class="form-control mb-2" @bind="@newProduct.Description" />
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <label class="form-label">Preis</label>
+            <input class="form-control mb-2" @bind="@newProduct.Price" />
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <button type="button" class="btn btn-primary" @onclick="@CreateProduct">Hinzufügen</button>
+            <button type="button" class="btn btn-danger" @onclick="@Cancel">Abbrechen</button>
+        </div>
+    </div>
+</form>
+
+
+@code {
+    Product newProduct = new();
+
+    async void CreateProduct()
+    {
+        if(string.IsNullOrWhiteSpace(newProduct.Description))
+        {
+            return;
+        }
+
+        await productService.InsertProduct(newProduct);
+        navigationManager.NavigateTo("produkte");
+    }
+
+    void Cancel()
+    {
+        navigationManager.NavigateTo("produkte");
+    }
+}
