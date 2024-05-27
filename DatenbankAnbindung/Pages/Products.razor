@@ -1,0 +1,63 @@
+﻿@page "/produkte"
+@using DatenbankAnbindung.Data
+@inject ProductService productService
+
+<h3>Products</h3>
+
+@if (allProducts == null)
+{
+    <p>Lade Daten...</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>
+                    ID
+                </th>
+                <th>
+                    Beschreibung
+                </th>
+                <th>
+                    Preis
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (Product product in allProducts)
+            {
+                <tr>
+                    <td>
+                        @product.Id
+                    </td>
+                    <td>
+                        @product.Description
+                    </td>
+                    <td>
+                        @product.Price
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<Product> allProducts;
+
+    // protected override void OnInitialized()
+    // {
+    //     base.OnInitialized();
+
+    //     allProducts = productService.GetProducts();
+    // }
+
+    protected override async Task OnInitializedAsync()
+    {
+
+        await base.OnInitializedAsync();
+
+        allProducts = await productService.GetProductsAsync();
+    }
+}

@@ -1,0 +1,29 @@
+﻿using Microsoft.EntityFrameworkCore;
+
+namespace DatenbankAnbindung.Data
+{
+    public class ProductService
+    {
+
+        private readonly ApplicationDbContext context;
+
+        public ProductService(ApplicationDbContext dbContext)
+        {
+            this.context = dbContext;
+        }
+
+
+        // CRUD-Methoden
+
+        public List<Product> GetProducts()
+        {
+            return context.Products.ToList();
+        }
+
+        // asynchrone Methode zum holen aller Daten der Produkt-Tabelle
+        public async Task<List<Product>> GetProductsAsync()
+        {
+            return await context.Products.ToListAsync();
+        }
+    }
+}
