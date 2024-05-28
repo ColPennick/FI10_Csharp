@@ -9,6 +9,10 @@
 <hr />
 
 <form>
+    @* Primärschlüssel muss gebunden werden.
+    Gleichzeitig darf dieser nicht verändert werden
+    Daher "hidden" *@
+    <input hidden @bind="@product.Id" />
     <div class="row">
         <div class="col-md-4">
             <label class="form-label" require>Beschreibung</label>
@@ -23,8 +27,8 @@
     </div>
     <div class="row">
         <div class="col-md-4">
-            @* <button type="button" class="btn btn-primary" @onclick="@CreateProduct">Hinzufügen</button>
-            <button type="button" class="btn btn-danger" @onclick="@Cancel">Abbrechen</button> *@
+            <button type="button" class="btn btn-primary" @onclick="@UpdateProduct">Änderung speichern</button>
+            <button type="button" class="btn btn-danger" @onclick="@Cancel">Abbrechen</button> 
         </div>
     </div>
 </form>
@@ -41,5 +45,16 @@
         await base.OnInitializedAsync();
 
         product = await productService.GetProduct(Id);
+    }
+
+    async void UpdateProduct()
+    {
+        await productService.UpdateProduct(product);
+        navigationManager.NavigateTo("produkte");
+    }
+
+    void Cancel()
+    {
+        navigationManager.NavigateTo("produkte");
     }
 }

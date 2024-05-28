@@ -38,5 +38,13 @@ namespace DatenbankAnbindung.Data
 
             return true;
         }
+
+        public async Task<bool> UpdateProduct(Product product)
+        {
+            context.Products.Update(product);
+            await context.SaveChangesAsync();
+
+            return true;
+        }
     }
 }
