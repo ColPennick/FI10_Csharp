@@ -26,6 +26,11 @@ namespace DatenbankAnbindung.Data
             return await context.Products.ToListAsync();
         }
 
+        public async Task<Product> GetProduct(int id)
+        {
+            return await context.Products.SingleOrDefaultAsync(p => p.Id == id);
+        }
+
         public async Task<bool> InsertProduct(Product product)
         {
             await context.Products.AddAsync(product);

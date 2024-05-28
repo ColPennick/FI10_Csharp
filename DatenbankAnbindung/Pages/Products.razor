@@ -24,6 +24,9 @@ else
                 <th>
                     Preis
                 </th>
+                <th>
+                    Aktionen
+                </th>
             </tr>
         </thead>
         <tbody>
@@ -38,6 +41,9 @@ else
                     </td>
                     <td>
                         @product.Price
+                    </td>
+                    <td>
+                        <a href="produktAendern/@product.Id" class="btn btn-secondary btn-sm">Ändern</a>
                     </td>
                 </tr>
             }

@@ -1,0 +1,45 @@
+﻿@page "/produktAendern/{id:int}"
+@using DatenbankAnbindung.Data
+@inject ProductService productService
+@inject NavigationManager navigationManager
+
+
+<h3>Produkt ändern</h3>
+
+<hr />
+
+<form>
+    <div class="row">
+        <div class="col-md-4">
+            <label class="form-label" require>Beschreibung</label>
+            <input class="form-control mb-2" @bind="@product.Description" />
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <label class="form-label">Preis</label>
+            <input class="form-control mb-2" @bind="@product.Price" />
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            @* <button type="button" class="btn btn-primary" @onclick="@CreateProduct">Hinzufügen</button>
+            <button type="button" class="btn btn-danger" @onclick="@Cancel">Abbrechen</button> *@
+        </div>
+    </div>
+</form>
+
+
+@code {
+    [Parameter]
+    public int Id { get; set; }
+
+    Product product = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        await base.OnInitializedAsync();
+
+        product = await productService.GetProduct(Id);
+    }
+}
