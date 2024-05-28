@@ -46,5 +46,13 @@ namespace DatenbankAnbindung.Data
 
             return true;
         }
+
+        public async Task<bool> DeleteProduct(Product product)
+        {
+            context.Products.Remove(product);
+            await context.SaveChangesAsync();
+
+            return true;
+        }
     }
 }

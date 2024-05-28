@@ -20,7 +20,12 @@
   </ItemGroup>
 
   <ItemGroup>
+    <_ContentIncludedByDefault Remove="Pages\DeleteProduct.razor" />
     <_ContentIncludedByDefault Remove="Pages\EditProduct.razor" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <UpToDateCheckInput Remove="Pages\DeleteProduct.razor" />
   </ItemGroup>
 
 </Project>
