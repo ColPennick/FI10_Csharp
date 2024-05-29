@@ -13,5 +13,12 @@
 
         // "Nur" eine sogenannte Navigation-Property
         public Teacher Teacher { get; set; }
+
+        public List<Student> Students { get; set; }
+
+        public Course()
+        {
+            this.Students = new List<Student>();
+        }
     }
 }

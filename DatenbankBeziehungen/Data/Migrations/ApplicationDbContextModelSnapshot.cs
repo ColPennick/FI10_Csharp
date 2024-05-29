@@ -22,7 +22,22 @@ namespace DatenbankBeziehungen.Data.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("DatenbankBeziehungen.Data.Course", b =>
+            modelBuilder.Entity("CourseStudent", b =>
+                {
+                    b.Property<int>("CoursesId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("StudentsId")
+                        .HasColumnType("int");
+
+                    b.HasKey("CoursesId", "StudentsId");
+
+                    b.HasIndex("StudentsId");
+
+                    b.ToTable("CourseStudent");
+                });
+
+            modelBuilder.Entity("DatenbankBeziehungen.Data.Model.Course", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -48,7 +63,24 @@ namespace DatenbankBeziehungen.Data.Migrations
                     b.ToTable("Courses");
                 });
 
-            modelBuilder.Entity("DatenbankBeziehungen.Data.Teacher", b =>
+            modelBuilder.Entity("DatenbankBeziehungen.Data.Model.Student", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Students");
+                });
+
+            modelBuilder.Entity("DatenbankBeziehungen.Data.Model.Teacher", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -267,9 +299,24 @@ namespace DatenbankBeziehungen.Data.Migrations
                     b.ToTable("AspNetUserTokens", (string)null);
                 });
 
-            modelBuilder.Entity("DatenbankBeziehungen.Data.Course", b =>
+            modelBuilder.Entity("CourseStudent", b =>
                 {
-                    b.HasOne("DatenbankBeziehungen.Data.Teacher", "Teacher")
+                    b.HasOne("DatenbankBeziehungen.Data.Model.Course", null)
+                        .WithMany()
+                        .HasForeignKey("CoursesId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("DatenbankBeziehungen.Data.Model.Student", null)
+                        .WithMany()
+                        .HasForeignKey("StudentsId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("DatenbankBeziehungen.Data.Model.Course", b =>
+                {
+                    b.HasOne("DatenbankBeziehungen.Data.Model.Teacher", "Teacher")
                         .WithMany("Courses")
                         .HasForeignKey("TeacherId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -329,7 +376,7 @@ namespace DatenbankBeziehungen.Data.Migrations
                         .IsRequired();
                 });
 
-            modelBuilder.Entity("DatenbankBeziehungen.Data.Teacher", b =>
+            modelBuilder.Entity("DatenbankBeziehungen.Data.Model.Teacher", b =>
                 {
                     b.Navigation("Courses");
                 });
