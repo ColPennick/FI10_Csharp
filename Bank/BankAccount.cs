@@ -2,7 +2,7 @@
 
 namespace BankAccountNS
 {
-    /// <summary>
+    /// <summary> 
     /// Bank account demo class.
     /// </summary>
     public class BankAccount
